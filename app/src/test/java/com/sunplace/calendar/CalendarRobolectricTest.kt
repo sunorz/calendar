@@ -80,7 +80,7 @@ class CalendarRobolectricTest {
   @Test
   fun `verify announcement content`() {
     val context = ApplicationProvider.getApplicationContext<Context>()
-    assertEquals("吃上调休红利", context.getString(R.string.announcement_content))
+    assertEquals("后会有期", context.getString(R.string.announcement_content))
   }
 
   @Test
