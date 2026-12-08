@@ -8,7 +8,6 @@ import android.util.Base64
 import androidx.core.content.FileProvider
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.sunplace.calendar.data.model.AppLanguage
 import com.sunplace.calendar.data.model.CalendarConfig
 import com.sunplace.calendar.data.model.CalendarDate
 import com.sunplace.calendar.data.model.DayInfo
